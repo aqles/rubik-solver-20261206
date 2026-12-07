@@ -678,7 +678,7 @@ function solveVariant(cube, ri, inv, budget, bestInit, seed) {
 }
 
 // ---------------------------------------------------------------- driver
-const TOTAL_NODE_BUDGET = 200000000;
+const TOTAL_NODE_BUDGET = 160000000;
 const TICKET_NODES = 3000000; // overridden by OPT.ticketNodes in tests
 
 // Solve a set of cubes within a total node budget. Work is issued as
